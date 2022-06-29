@@ -1,3 +1,5 @@
 Welcome to the automated-life wiki!
 
-![Image](https://6j0nm8.axshare.com/#id=2p2bht?raw=true)
+![](https://www.figma.com/file/fTRaj2cnhZVDPuBHhjutzL/Move-the-Chain%3A-Feature-Set?node-id=7240%3A100968)
+
+![](https://www.figma.com/file/fTRaj2cnhZVDPuBHhjutzL/Move-the-Chain%3A-Feature-Set?node-id=7240%3A100968)
