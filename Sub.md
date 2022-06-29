@@ -4,4 +4,4 @@ Joplin is a free, open source note taking and to-do application, which helps you
 
 The notes in this notebook give an overview of what Joplin can do and how to use it. In general, the three applications share roughly the same functionalities; any differences will be clearly indicated.
 
-![](:/f8322385e475405eb66ca4e67a890eff)
+![image](https://user-images.githubusercontent.com/107869598/176339263-a7de5c60-8869-4589-bf1e-f14f11419fd8.png)
